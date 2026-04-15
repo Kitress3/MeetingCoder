@@ -1,0 +1,12 @@
+node_modules/
+out/
+release/
+.DS_Store
+Thumbs.db
+
+tmp_utf8_probe.py
+tmp_utf8_probe_no_reconfigure.py
+tmp_utf8_probe_output.json
+summary.md
+
+*.log
